@@ -101,7 +101,9 @@ def prepare_data(df):
     X = df[available_features].copy()
     y = df[TARGET_COLUMN].copy()
     
-    # Handle missing values
+    # Handle missing values and infinity
+    import numpy as np
+    X = X.replace([np.inf, -np.inf], np.nan)
     X = X.fillna(0)
     
     # Print class distribution

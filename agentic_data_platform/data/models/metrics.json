@@ -1,21 +1,32 @@
 {
   "accuracy": 1.0,
-  "precision": 0.0,
-  "recall": 0.0,
-  "f1_score": 0.0,
-  "roc_auc": 0.5,
-  "training_date": "2026-02-03T21:42:05.561221",
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "training_date": "2026-02-04T00:06:36.361226",
   "n_samples": 8,
-  "n_features": 9,
+  "n_features": 15,
   "confusion_matrix": [
     [
-      8
+      7,
+      0
+    ],
+    [
+      0,
+      1
     ]
   ],
   "feature_importance": {
+    "purchases_last_24h": 0.42681581617223213,
+    "total_purchases": 0.42681581617223213,
+    "total_revenue": 0.39175980024047125,
+    "avg_order_value": 0.39175980024047125,
+    "max_purchase_value": 0.39175980024047125,
+    "min_purchase_value": 0.39175980024047125,
     "total_events": 0.0,
-    "view_count": -2.0965156424472604,
-    "cart_count": -1.3853253285989509,
+    "view_count": -0.21553881442266937,
+    "cart_count": -0.05957334817546732,
     "unique_products": 0.0,
     "activity_span_hours": 0.0,
     "events_per_hour": 0.0,
@@ -24,6 +35,12 @@
     "overall_conversion": 0.0
   },
   "feature_names": [
+    "purchases_last_24h",
+    "total_purchases",
+    "total_revenue",
+    "avg_order_value",
+    "max_purchase_value",
+    "min_purchase_value",
     "total_events",
     "view_count",
     "cart_count",
