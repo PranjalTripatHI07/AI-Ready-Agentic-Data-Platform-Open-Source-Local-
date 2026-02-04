@@ -502,4 +502,4 @@ See `requirements.txt` for Python dependencies.
 
 ## 📄 License
 
-This project is open source. See LICENSE file for details.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
